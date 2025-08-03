@@ -1,0 +1,16 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_profile"
+        android:title="Profile" />
+    <item android:id="@+id/action_report_issue"
+        android:title="📝 Report Issue" />
+    <item android:id="@+id/action_send_feedback"
+        android:title="💬 Send Feedback" />
+    <item android:id="@+id/light_theme"
+        android:title="Light Mode" />
+    <item android:id="@+id/dark_theme"
+        android:title="Dark Mode" />
+    <item android:id="@+id/system_theme"
+        android:title="System Default" />
+    <item android:id="@+id/action_logout"
+        android:title="Logout" />
+</menu>
